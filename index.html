@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Savers Cleaning carousel</title>
+<meta name="claude:search" content="A five-slide social media carousel for a cleaning business, with bold flat-colour slides and a cartoon sponge mascot evicting dust bunnies. Viewers swipe through the storyboard and can export each 1080 by 1350 slide as a PNG. It resembles an Instagram carousel or flyer set.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Familjen+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --scale: .3; }
+  body { margin: 0; padding: 32px; background: #f2f3f5; font-family: system-ui, sans-serif; color: #111; }
+  h1 { font-size: 20px; margin: 0 0 8px; }
+  .note { max-width: 70ch; margin: 0 0 24px; line-height: 1.5; }
+  .bar { display: flex; gap: 12px; margin: 0 0 24px; flex-wrap: wrap; }
+  .bar button { font: inherit; font-weight: 600; padding: 12px 18px; border: 0; background: #111; color: #fff; cursor: pointer; }
+  .board { display: flex; flex-wrap: wrap; gap: 20px; }
+  .cell { width: calc(1080px * var(--scale)); height: calc(1350px * var(--scale)); overflow: hidden; position: relative; }
+  .cell .slide { transform: scale(var(--scale)); transform-origin: 0 0; }
+  .cap { font-size: 13px; margin-top: 6px; }
+  .slide { width: 1080px; height: 1350px; position: relative; overflow: hidden; box-sizing: border-box; }
+  #out { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 32px; }
+  #out img { width: 216px; height: 270px; display: block; }
+  #out .sv { display:block; margin-top:6px; font:600 14px system-ui,sans-serif; padding:10px 12px; min-height:44px; border:0; background:#111; color:#fff; width:216px; cursor:pointer; }
+  #out .nt { font-size:13px; max-width:216px; margin-top:4px; }
+  @media (max-width:600px){ :root{ --scale:.28 } body{ padding:16px } }
+  /* Slide styles */
+  .slide div { position: absolute; box-sizing: border-box; }
+  .slide .li, .slide .li *, .slide .card div, .slide .logo div { position: static; }
+  .slide .li .ic { position: relative; }
+  .big { left: 60px; width: 960px; font: 140px/1 "Archivo Black", "Arial Black", sans-serif; letter-spacing: -2px; }
+  .hd { left: 60px; width: 960px; font: 72px/1.08 "Archivo Black", "Arial Black", sans-serif; }
+  .bd { left: 60px; font: 600 44px/1.25 "Familjen Grotesk", Arial, sans-serif; }
+  .pic svg { display: block; }
+  .card { background: #fff; color: #111; padding: 40px 44px; font: 700 48px/1.3 "Familjen Grotesk", Arial, sans-serif; border: 6px solid #111; }
+  .card .eq { border-top: 6px solid #111; margin-top: 14px; padding-top: 14px; font-family: "Archivo Black", "Arial Black", sans-serif; font-weight: 400; font-size: 46px; line-height: 1.15; }
+  .list { left: 60px; width: 620px; font: 700 46px/1.2 "Familjen Grotesk", Arial, sans-serif; }
+  .li { display: flex; align-items: center; gap: 22px; margin-bottom: 30px; }
+  .ic { width: 52px; height: 52px; flex: none; }
+  .btn { left: 60px; background: #111; color: #FF5A1F; padding: 34px 48px; font: 56px/1 "Archivo Black", "Arial Black", sans-serif; }
+  .logo { left: 60px; width: 470px; background: #111; color: #fff; padding: 30px 34px; }
+  .logo .l1 { font: 92px/1 "Archivo Black", "Arial Black", sans-serif; }
+  .logo .l2 { font: 700 34px/1.2 "Familjen Grotesk", Arial, sans-serif; margin-top: 12px; }
+  .mk { left: 60px; top: 1226px; width: 64px; height: 64px; font: 44px/64px "Archivo Black", "Arial Black", sans-serif; text-align: center; }
+  .web { left: 290px; width: 500px; top: 1240px; text-align: center; font: 700 34px/36px "Familjen Grotesk", Arial, sans-serif; }
+  .sw { right: 60px; top: 1240px; font: 700 34px/36px "Familjen Grotesk", Arial, sans-serif; }
+</style>
+</head>
+<body>
+<h1>Savers Cleaning: “Evicted.”</h1>
+<p class="note">Five funny slides on why to choose Savers. A sponge mascot serves dust bunnies an eviction notice, then shows off three reasons (spotless, saves your weekend, honest) and closes with a call to book. The website is a placeholder until you send the real one.</p>
+<div class="bar">
+  <button id="all">Export all slides as PNG</button>
+  <button id="saveall" hidden>Save all PNGs</button>
+</div>
+<p id="msg" class="note" aria-live="polite"></p>
+<div style="display:none">
+</div>
+<div class="board"><figure style="margin:0"><div class="cell"><div class="slide" data-name="hook" style="background:#1D4ED8"><div class="big" style="color:#FFFFFF;font-size:150px;top:70px">Evicted.</div>
+<div class="hd" style="color:#FFFFFF;top:250px">Dear dust bunnies: you’ve got 24 hours.</div>
+<div class="pic" style="left:30px;top:440px;width:1020px;height:670px"><svg viewBox="0 0 1000 640" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><g transform="translate(30 200) scale(1.6)"><g><circle cx="110" cy="70" r="0" fill="#9AA3AD" stroke="#111" stroke-width="6"/><ellipse cx="110" cy="60" rx="22" ry="62" fill="#9AA3AD" stroke="#111" stroke-width="7" transform="rotate(-14 110 60)"/><ellipse cx="170" cy="60" rx="22" ry="62" fill="#9AA3AD" stroke="#111" stroke-width="7" transform="rotate(14 170 60)"/><path d="M60 210 q-20 -40 10 -70 q0 -40 40 -40 q30 -30 60 0 q40 0 40 40 q30 30 10 70 q10 40 -30 50 q-30 25 -60 0 q-40 0 -50 -30 q-25 -5 -20 -20z" fill="#9AA3AD" stroke="#111" stroke-width="7"/><circle cx="118" cy="160" r="18" fill="#fff" stroke="#111" stroke-width="5"/><circle cx="168" cy="160" r="18" fill="#fff" stroke="#111" stroke-width="5"/><circle cx="118" cy="164" r="7" fill="#111"/><circle cx="168" cy="164" r="7" fill="#111"/><ellipse cx="143" cy="205" rx="14" ry="18" fill="#111"/><path d="M220 120 q12 20 0 30 q-12 -10 0 -30z" fill="#7FD3FF" stroke="#111" stroke-width="4"/><rect x="10" y="215" width="80" height="62" fill="#8B4A1E" stroke="#111" stroke-width="6"/><path d="M32 215 v-18 h36 v18" stroke="#111" stroke-width="6" fill="none"/><rect x="10" y="240" width="80" height="8" fill="#111"/><path d="M100 260 L70 240" stroke="#111" stroke-width="10" stroke-linecap="round"/></g></g><g transform="translate(400 60) scale(1.1)"><path d="M150 418 L138 482 M250 418 L262 482" stroke="#111" stroke-width="12" stroke-linecap="round"/><ellipse cx="128" cy="486" rx="34" ry="14" fill="#111"/><ellipse cx="272" cy="486" rx="34" ry="14" fill="#111"/><path d="M64 280 L20 330" stroke="#111" stroke-width="12" stroke-linecap="round" fill="none"/><path d="M336 280 L330 180" stroke="#111" stroke-width="12" stroke-linecap="round" fill="none"/><rect x="60" y="130" width="280" height="290" rx="16" fill="#FFD60A" stroke="#111" stroke-width="8"/><rect x="60" y="78" width="280" height="62" rx="12" fill="#2E9E4F" stroke="#111" stroke-width="8"/><ellipse cx="100" cy="170" rx="14" ry="10" fill="#E0AE00"/><ellipse cx="300" cy="190" rx="12" ry="8" fill="#E0AE00"/><ellipse cx="110" cy="380" rx="16" ry="11" fill="#E0AE00"/><ellipse cx="290" cy="370" rx="12" ry="8" fill="#E0AE00"/><ellipse cx="200" cy="395" rx="10" ry="7" fill="#E0AE00"/><ellipse cx="320" cy="300" rx="9" ry="6" fill="#E0AE00"/><circle cx="160" cy="230" r="30" fill="#fff" stroke="#111" stroke-width="7"/><circle cx="240" cy="230" r="30" fill="#fff" stroke="#111" stroke-width="7"/><circle cx="166" cy="234" r="12" fill="#111"/><circle cx="246" cy="234" r="12" fill="#111"/><path d="M160 320 L240 320 L230 345 L170 345z" stroke="#111" stroke-width="9" stroke-linecap="round" fill="#7A1F1F"/></g><g transform="translate(400 60) scale(1.1) translate(-60 -30)"><g transform="rotate(8 395 150)"><rect x="300" y="40" width="210" height="250" fill="#fff" stroke="#111" stroke-width="7"/><text x="405" y="105" font-family="Archivo Black, Arial Black, sans-serif" font-size="34" text-anchor="middle" fill="#111">EVICTION</text><text x="405" y="145" font-family="Archivo Black, Arial Black, sans-serif" font-size="34" text-anchor="middle" fill="#111">NOTICE</text><rect x="330" y="175" width="150" height="10" fill="#111"/><rect x="330" y="200" width="120" height="10" fill="#111"/><rect x="330" y="225" width="140" height="10" fill="#111"/></g></g></svg></div>
+<div class="bd" style="color:#FFFFFF;top:1150px;font-size:38px;width:960px;text-align:center">Swipe for the full list of charges.</div>
+<div class="mk" style="background:#FFFFFF;color:#1D4ED8">S</div><div class="web" style="color:#FFFFFF">your-website.co.uk</div><div class="sw" style="color:#FFFFFF">Swipe →</div></div></div><figcaption class="cap">1. Hook</figcaption></figure><figure style="margin:0"><div class="cell"><div class="slide" data-name="spotless" style="background:#FFD60A"><div class="big" style="color:#111111;top:70px">Spotless.</div>
+<div class="hd" style="color:#111111;top:250px">We clean like your mum’s coming round.</div>
+<div class="bd" style="color:#111111;top:480px;width:470px">Skirting boards, light switches, the bit behind the loo. Places you forgot you owned.</div>
+<div class="pic" style="left:540px;top:600px;width:560px;height:560px"><svg viewBox="0 0 520 520" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><g transform="translate(20 10)"><path d="M150 418 L138 482 M250 418 L262 482" stroke="#111" stroke-width="12" stroke-linecap="round"/><ellipse cx="128" cy="486" rx="34" ry="14" fill="#111"/><ellipse cx="272" cy="486" rx="34" ry="14" fill="#111"/><path d="M64 280 L20 340" stroke="#111" stroke-width="12" stroke-linecap="round" fill="none"/><rect x="60" y="130" width="280" height="290" rx="16" fill="#FFD60A" stroke="#111" stroke-width="8"/><rect x="60" y="78" width="280" height="62" rx="12" fill="#2E9E4F" stroke="#111" stroke-width="8"/><ellipse cx="100" cy="170" rx="14" ry="10" fill="#E0AE00"/><ellipse cx="300" cy="190" rx="12" ry="8" fill="#E0AE00"/><ellipse cx="110" cy="380" rx="16" ry="11" fill="#E0AE00"/><ellipse cx="290" cy="370" rx="12" ry="8" fill="#E0AE00"/><ellipse cx="200" cy="395" rx="10" ry="7" fill="#E0AE00"/><ellipse cx="320" cy="300" rx="9" ry="6" fill="#E0AE00"/><circle cx="160" cy="230" r="30" fill="#fff" stroke="#111" stroke-width="7"/><circle cx="240" cy="230" r="30" fill="#fff" stroke="#111" stroke-width="7"/><circle cx="166" cy="234" r="12" fill="#111"/><circle cx="246" cy="234" r="12" fill="#111"/><path d="M160 320 Q200 340 240 320" stroke="#111" stroke-width="9" stroke-linecap="round" fill="#7A1F1F"/><path d="M336 280 L380 200" stroke="#111" stroke-width="12" stroke-linecap="round"/><rect x="372" y="130" width="22" height="90" fill="#111" transform="rotate(30 383 175)"/><circle cx="410" cy="90" r="62" fill="#BDE7FF" fill-opacity=".6" stroke="#111" stroke-width="12"/></g></svg></div>
+<div class="mk" style="background:#111111;color:#FFD60A">S</div><div class="web" style="color:#111111">your-website.co.uk</div><div class="sw" style="color:#111111">Swipe →</div></div></div><figcaption class="cap">2. Spotless</figcaption></figure><figure style="margin:0"><div class="cell"><div class="slide" data-name="savers" style="background:#D1006B"><div class="big" style="color:#FFFFFF;top:70px">Savers.</div>
+<div class="hd" style="color:#FFFFFF;top:250px">Savers by name. Lifesavers by nature.</div>
+<div class="pic" style="left:-30px;top:640px;width:520px;height:560px"><svg viewBox="0 0 520 560" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><path d="M30 470 L470 400 M100 470 L80 520 M420 410 L450 520" stroke="#111" stroke-width="12" stroke-linecap="round"/><g transform="translate(70 0) rotate(-10 200 300)"><path d="M150 418 L138 482 M250 418 L262 482" stroke="#111" stroke-width="12" stroke-linecap="round"/><ellipse cx="128" cy="486" rx="34" ry="14" fill="#111"/><ellipse cx="272" cy="486" rx="34" ry="14" fill="#111"/><path d="M64 260 L20 200" stroke="#111" stroke-width="12" stroke-linecap="round" fill="none"/><path d="M336 280 L390 330" stroke="#111" stroke-width="12" stroke-linecap="round" fill="none"/><rect x="60" y="130" width="280" height="290" rx="16" fill="#FFD60A" stroke="#111" stroke-width="8"/><rect x="60" y="78" width="280" height="62" rx="12" fill="#2E9E4F" stroke="#111" stroke-width="8"/><ellipse cx="100" cy="170" rx="14" ry="10" fill="#E0AE00"/><ellipse cx="300" cy="190" rx="12" ry="8" fill="#E0AE00"/><ellipse cx="110" cy="380" rx="16" ry="11" fill="#E0AE00"/><ellipse cx="290" cy="370" rx="12" ry="8" fill="#E0AE00"/><ellipse cx="200" cy="395" rx="10" ry="7" fill="#E0AE00"/><ellipse cx="320" cy="300" rx="9" ry="6" fill="#E0AE00"/><rect x="122" y="208" width="76" height="40" fill="#111"/><rect x="204" y="208" width="76" height="40" fill="#111"/><rect x="190" y="220" width="22" height="8" fill="#111"/><path d="M150 310 Q200 360 250 310" stroke="#111" stroke-width="9" stroke-linecap="round" fill="#7A1F1F"/><rect x="-20" y="150" width="60" height="70" fill="#fff" stroke="#111" stroke-width="7"/><path d="M-20 170 h-20 v30 h20" stroke="#111" stroke-width="7" fill="none"/><path d="M0 135 q10 -15 0 -30 M20 135 q10 -15 0 -30" stroke="#111" stroke-width="5" fill="none"/></g></svg></div>
+<div class="card" style="left:520px;top:480px;width:500px">
+<div>Your weekend</div><div>− scrubbing</div><div>+ us</div><div class="eq">= an actual weekend</div></div>
+<div class="mk" style="background:#FFFFFF;color:#D1006B">S</div><div class="web" style="color:#FFFFFF">your-website.co.uk</div><div class="sw" style="color:#FFFFFF">Swipe →</div></div></div><figcaption class="cap">3. Savers</figcaption></figure><figure style="margin:0"><div class="cell"><div class="slide" data-name="honest" style="background:#00A651"><div class="big" style="color:#111111;top:70px">Honest.</div>
+<div class="hd" style="color:#111111;top:250px">What you get (and what you don’t).</div>
+<div class="list" style="color:#111111;top:470px"><div class="li"><div class="ic"><svg viewBox="0 0 40 40" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><path d='M6 21 L16 31 L34 9' stroke='#111111' stroke-width='7' fill='none' stroke-linecap='square'/></svg></div><span>On time, every time</span></div><div class="li"><div class="ic"><svg viewBox="0 0 40 40" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><path d='M6 21 L16 31 L34 9' stroke='#111111' stroke-width='7' fill='none' stroke-linecap='square'/></svg></div><span>We bring our own kit</span></div><div class="li"><div class="ic"><svg viewBox="0 0 40 40" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><path d='M6 21 L16 31 L34 9' stroke='#111111' stroke-width='7' fill='none' stroke-linecap='square'/></svg></div><span>Sparkling, top to bottom</span></div><div class="li"><div class="ic"><svg viewBox="0 0 40 40" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><path d='M8 8 L32 32 M32 8 L8 32' stroke='#111111' stroke-width='7' stroke-linecap='square'/></svg></div><span>Judging your oven</span></div></div>
+<div class="pic" style="left:520px;top:745px;width:540px;height:439px"><svg viewBox="0 0 640 520" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="230" width="220" height="250" fill="#E6E6E6" stroke="#111" stroke-width="8"/><rect x="40" y="290" width="160" height="150" fill="#333" stroke="#111" stroke-width="6"/><circle cx="50" cy="258" r="10" fill="#111"/><circle cx="90" cy="258" r="10" fill="#111"/><circle cx="130" cy="258" r="10" fill="#111"/><path d="M60 200 q20 -30 0 -60 q-20 -30 0 -60 M120 200 q20 -30 0 -60 q-20 -30 0 -60" stroke="#555" stroke-width="12" stroke-linecap="round" fill="none"/><g transform="translate(220 10)"><path d="M150 418 L138 482 M250 418 L262 482" stroke="#111" stroke-width="12" stroke-linecap="round"/><ellipse cx="128" cy="486" rx="34" ry="14" fill="#111"/><ellipse cx="272" cy="486" rx="34" ry="14" fill="#111"/><path d="M64 280 L20 340" stroke="#111" stroke-width="12" stroke-linecap="round" fill="none"/><path d="M336 280 L395 185" stroke="#111" stroke-width="12" stroke-linecap="round" fill="none"/><rect x="60" y="130" width="280" height="290" rx="16" fill="#FFD60A" stroke="#111" stroke-width="8"/><rect x="60" y="78" width="280" height="62" rx="12" fill="#2E9E4F" stroke="#111" stroke-width="8"/><ellipse cx="100" cy="170" rx="14" ry="10" fill="#E0AE00"/><ellipse cx="300" cy="190" rx="12" ry="8" fill="#E0AE00"/><ellipse cx="110" cy="380" rx="16" ry="11" fill="#E0AE00"/><ellipse cx="290" cy="370" rx="12" ry="8" fill="#E0AE00"/><ellipse cx="200" cy="395" rx="10" ry="7" fill="#E0AE00"/><ellipse cx="320" cy="300" rx="9" ry="6" fill="#E0AE00"/><circle cx="160" cy="230" r="30" fill="#fff" stroke="#111" stroke-width="7"/><circle cx="240" cy="230" r="30" fill="#fff" stroke="#111" stroke-width="7"/><circle cx="166" cy="234" r="12" fill="#111"/><circle cx="246" cy="234" r="12" fill="#111"/><path d="M150 310 Q200 360 250 310" stroke="#111" stroke-width="9" stroke-linecap="round" fill="#7A1F1F"/><rect x="384" y="150" width="34" height="40" rx="8" fill="#111"/><rect x="392" y="118" width="16" height="40" rx="8" fill="#111"/></g></svg></div>
+<div class="mk" style="background:#111111;color:#00A651">S</div><div class="web" style="color:#111111">your-website.co.uk</div><div class="sw" style="color:#111111">Swipe →</div></div></div><figcaption class="cap">4. Honest</figcaption></figure><figure style="margin:0"><div class="cell"><div class="slide" data-name="book" style="background:#FF5A1F"><div class="big" style="color:#111111;top:70px">Book us.</div>
+<div class="hd" style="color:#111111;top:250px">Your home. Our elbow grease.</div>
+<div class="btn" style="top:470px">Message us today</div>
+<div class="logo" style="top:640px"><div class="l1">Savers</div><div class="l2">Cleaning</div></div>
+<div class="pic" style="left:560px;top:620px;width:520px;height:560px"><svg viewBox="0 0 520 560" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><g transform="translate(20 10)"><path d="M10 40 L60 470" stroke="#8B4A1E" stroke-width="14" stroke-linecap="round"/><path d="M20 470 h90 l10 40 h-110z" fill="#fff" stroke="#111" stroke-width="7"/><path d="M30 510 v20 M55 510 v24 M80 510 v20 M100 510 v22" stroke="#111" stroke-width="7"/></g><g transform="translate(90 20)"><path d="M150 418 L138 482 M250 418 L262 482" stroke="#111" stroke-width="12" stroke-linecap="round"/><ellipse cx="128" cy="486" rx="34" ry="14" fill="#111"/><ellipse cx="272" cy="486" rx="34" ry="14" fill="#111"/><path d="M64 280 L-10 260" stroke="#111" stroke-width="12" stroke-linecap="round" fill="none"/><path d="M336 280 L395 170" stroke="#111" stroke-width="12" stroke-linecap="round" fill="none"/><rect x="60" y="130" width="280" height="290" rx="16" fill="#FFD60A" stroke="#111" stroke-width="8"/><rect x="60" y="78" width="280" height="62" rx="12" fill="#2E9E4F" stroke="#111" stroke-width="8"/><ellipse cx="100" cy="170" rx="14" ry="10" fill="#E0AE00"/><ellipse cx="300" cy="190" rx="12" ry="8" fill="#E0AE00"/><ellipse cx="110" cy="380" rx="16" ry="11" fill="#E0AE00"/><ellipse cx="290" cy="370" rx="12" ry="8" fill="#E0AE00"/><ellipse cx="200" cy="395" rx="10" ry="7" fill="#E0AE00"/><ellipse cx="320" cy="300" rx="9" ry="6" fill="#E0AE00"/><circle cx="160" cy="230" r="30" fill="#fff" stroke="#111" stroke-width="7"/><circle cx="240" cy="230" r="30" fill="#fff" stroke="#111" stroke-width="7"/><circle cx="166" cy="234" r="12" fill="#111"/><circle cx="246" cy="234" r="12" fill="#111"/><path d="M150 310 Q200 370 250 310" stroke="#111" stroke-width="9" stroke-linecap="round" fill="#7A1F1F"/></g></svg></div>
+<div class="mk" style="background:#111111;color:#FF5A1F">S</div><div class="web" style="color:#111111">your-website.co.uk</div></div></div><figcaption class="cap">5. Close</figcaption></figure></div>
+<div id="out"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script>
+{
+const dlP = (window.claude && claude.use) ? claude.use('downloads').catch(() => null) : Promise.resolve(null);
+const files = [];
+const msg = document.getElementById('msg');
+function say(t) { msg.textContent = t; }
+function why(e) {
+  const c = e && e.code;
+  if (c === 'declined') return 'Not saved.';
+  if (c === 'host_unavailable') return 'This app can’t save files. Open the page in a browser, or long-press each image to save it.';
+  if (c === 'rate_limited') return 'One moment, then try again.';
+  return 'Saving isn’t available here. Long-press (or right-click) each image to save it.';
+}
+async function saveOne(f, note) {
+  const dl = await dlP;
+  if (!dl) {
+    if (window.claude) { note.textContent = why(); return false; }
+    const a = document.createElement('a'); a.href = URL.createObjectURL(f.blob); a.download = f.name;
+    document.body.appendChild(a); a.click(); a.remove(); note.textContent = 'Downloaded'; return true;
+  }
+  try { await dl.save({ filename: f.name, data: f.blob }); note.textContent = 'Saved'; return true; }
+  catch (e) { note.textContent = why(e); if (e && e.code === 'declined') return true; return false; }
+}
+async function exportSlide(slide, i) {
+  const holder = document.createElement('div');
+  holder.style.cssText = 'position:fixed;left:-20000px;top:0;width:1080px;height:1350px;';
+  const copy = slide.cloneNode(true);
+  copy.style.transform = 'none';
+  holder.appendChild(copy);
+  document.body.appendChild(holder);
+  await document.fonts.ready;
+  const canvas = await html2canvas(copy, { width: 1080, height: 1350, scale: 1, backgroundColor: null, useCORS: true });
+  holder.remove();
+  const blob = await new Promise(r => canvas.toBlob(r, 'image/png'));
+  const name = `${String(i + 1).padStart(2, '0')}-${slide.dataset.name || 'slide'}.png`;
+  const box = document.createElement('div');
+  const img = document.createElement('img'); img.alt = name; img.src = URL.createObjectURL(blob);
+  const btn = document.createElement('button'); btn.className = 'sv'; btn.textContent = 'Save ' + name;
+  const note = document.createElement('div'); note.className = 'nt';
+  const f = { name, blob, note };
+  btn.addEventListener('click', () => saveOne(f, note));
+  box.append(img, btn, note);
+  document.getElementById('out').appendChild(box);
+  files.push(f);
+}
+const saveAll = document.getElementById('saveall');
+document.getElementById('all').addEventListener('click', async (e) => {
+  const btn = e.currentTarget; btn.disabled = true; btn.textContent = 'Exporting…';
+  document.getElementById('out').innerHTML = ''; files.length = 0; saveAll.hidden = true;
+  const slides = [...document.querySelectorAll('.slide')];
+  for (let i = 0; i < slides.length; i++) await exportSlide(slides[i], i);
+  btn.disabled = false; btn.textContent = 'Export all slides as PNG';
+  const dl = await dlP;
+  if (dl || !window.claude) { saveAll.hidden = false; say('Done. Save them all, or one at a time below. You’ll be asked to confirm each one.'); }
+  else say('Done. Long-press (or right-click) each image below to save it.');
+});
+saveAll.addEventListener('click', async () => {
+  saveAll.disabled = true;
+  for (const f of files) { if (!(await saveOne(f, f.note))) break; }
+  saveAll.disabled = false;
+});
+}
+</script>
+</body>
+</html>
