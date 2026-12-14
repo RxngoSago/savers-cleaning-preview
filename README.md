@@ -1,5 +1,8 @@
-# Savers Cleaning carousel preview
+# Savers Cleaning Services: website preview
 
-A 5-slide social media carousel (1080x1350). Open the live page and press "Export all slides as PNG" to download the slides.
+A revamped website for Savers Cleaning Services, shared for review.
 
-Live page: https://rxngosago.github.io/savers-cleaning-preview/
+- Website preview: https://rxngosago.github.io/savers-cleaning-preview/
+- Social carousel: https://rxngosago.github.io/savers-cleaning-preview/carousel/
+
+The quote form is not connected to an inbox yet, so nothing is sent from it.
